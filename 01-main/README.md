@@ -395,10 +395,12 @@ cog.out(pretty_list)
 | [<img src="../.github/github.png" align="top" width="20" />](https://www.linux-assistant.org/) | `linux-assistant` | <i>A daily linux helper with powerful integrated search, routines checks and administrative tasks.</i> |
 | [<img src="../.github/direct.png" align="top" width="20" />](https://codeberg.org/psygreg/linuxtoys) | `linuxtoys` | <i>A collection of tools for Linux in a user-friendly way.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://butterfly.linwood.dev/) | `linwood-butterfly` | <i>Open-source cross-platform vector note-taking and drawing application.</i> |
+| [<img src="../.github/github.png" align="top" width="20" />](https://github.com/MoazSalem/litefin) | `litefin` | <i>An open-source Jellyfin and Emby client for browsing and playing media.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://litestream.io/) | `litestream` | <i>Streaming SQLite backup and replication CLI targeting S3-compatible storage.</i> |
 | [<img src="../.github/direct.png" align="top" width="20" />](https://obdev.at/products/littlesnitch-linux) | `littlesnitch` | <i>Little Snitch for Linux monitors outgoing network connections and lets you decide which applications are allowed to connect to the internet.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://github.com/chaqchase/lla) | `lla` | <i>High-performance modern ls replacement with tree, table, and plugin views.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://github.com/localsend/localsend) | `localsend` | <i>An open source cross-platform alternative to AirDrop</i> |
+| [<img src="../.github/github.png" align="top" width="20" />](https://localsr.com/) | `localsr` | <i>Offline AI image and video upscaling, denoising, and restoration desktop app.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://grafana.com/oss/loki) | `logcli` | <i>Official command-line client for querying and tailing Grafana Loki logs.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://github.com/gavindi/lookout) | `lookout` | <i>A native GNOME client for mail, calendars, contacts, and tasks.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://github.com/Chaos-Tic/Lorenz) | `lorenz` | <i>Drag a file and pick a radial wheel to convert, edit or act on it, all locally.</i> |
@@ -617,6 +619,7 @@ cog.out(pretty_list)
 | [<img src="../.github/github.png" align="top" width="20" />](https://github.com/raspberrypi/rpi-imager) | `rpi-imager` | <i>Raspberry Pi Imaging Utility.</i> |
 | [<img src="../.github/direct.png" align="top" width="20" />](https://posit.co/) | `rstudio` | <i>Professional software for data science teams.</i> |
 | [<img src="../.github/direct.png" align="top" width="20" />](https://posit.co) | `rstudio-server` | <i>Professional software for data science teams.</i> |
+| [<img src="../.github/github.png" align="top" width="20" />](https://github.com/swedishembedded/rtop) | `rtop` | <i>Real-time Linux system monitor and process manager written in Rust.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://rubickcenter.github.io/docs) | `rubick` | <i>Open-source desktop plugin toolbox and launcher for developer utilities.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://github.com/totoshko88/RustConn) | `rustconn` | <i>A modern connection manager for SSH, RDP, VNC, SPICE, and other remote connection protocols.</i> |
 | [<img src="../.github/github.png" align="top" width="20" />](https://rustdesk.com/) | `rustdesk` | <i>Open source virtual / remote desktop infrastructure for everyone!</i> |
